@@ -379,3 +379,126 @@ footer {
     color: white;
     transform: translateY(-3px);
 }
+
+/* =================================
+   UGDC CUSTOMER PORTFOLIO
+   PROJECT CARDS - 01 TO 010
+================================= */
+
+.portfolio {
+    padding: 70px 7%;
+    text-align: center;
+    background: #f5f7fa;
+}
+
+.portfolio h2 {
+    color: #071b35;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.portfolio > p {
+    margin-bottom: 35px;
+    color: #555;
+}
+
+.portfolio-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.project-card {
+    background: #ffffff;
+    padding: 25px 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+}
+
+.project-image {
+    width: 65px;
+    height: 65px;
+    background: #071b35;
+    color: #e9ad37;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 23px;
+    font-weight: bold;
+    margin: 0 auto 20px;
+}
+
+.project-card h3 {
+    color: #071b35;
+    margin-bottom: 12px;
+}
+
+.project-card p {
+    color: #555;
+    min-height: 55px;
+    margin-bottom: 20px;
+}
+
+.project-card a,
+.project-card button {
+    display: inline-block;
+    padding: 11px 15px;
+    margin: 5px 3px;
+    border: none;
+    border-radius: 5px;
+    background: #071b35;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.project-card button {
+    background: #e9ad37;
+    color: #071b35;
+}
+
+.project-card a:hover,
+.project-card button:hover {
+    opacity: 0.8;
+    transform: translateY(-2px);
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    .portfolio-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .portfolio {
+        padding: 50px 5%;
+    }
+
+    .portfolio-container {
+        grid-template-columns: 1fr;
+    }
+
+    .portfolio h2 {
+        font-size: 26px;
+    }
+
+    .project-card {
+        padding: 25px 15px;
+    }
+
+}

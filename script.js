@@ -37,18 +37,37 @@ navLinks.forEach(function(link) {
 
 function orderWebsite(websiteName) {
 
-    const phone = "265XXXXXXXXX";
+    const phone = "2658904030557";
 
     const message =
-        "Hello UGDC! I am interested in ordering a " +
-        websiteName +
-        ". Please provide more information and pricing.";
+`HELLO UGDC!
+
+I am interested in ordering:
+
+Website: ${websiteName}
+
+Please provide more information about:
+- Website design
+- Features
+- Pricing
+- Development time
+
+Thank you.
+`;
 
     const url =
         "https://wa.me/" +
         phone +
         "?text=" +
         encodeURIComponent(message);
+
+    if (phone === "265XXXXXXXXX") {
+
+        alert("Please configure the UGDC WhatsApp number in script.js.");
+
+        return;
+
+    }
 
     window.open(url, "_blank");
 
@@ -57,4 +76,10 @@ function orderWebsite(websiteName) {
 
 /* 4. WEBSITE INITIALIZATION */
 
-console.log("UGDC Portfolio Loaded Successfully!");
+document.addEventListener("DOMContentLoaded", function() {
+
+    console.log("UGDC Portfolio Loaded Successfully!");
+
+    console.log("10 Website Projects Available.");
+
+});
